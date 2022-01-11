@@ -33,3 +33,16 @@ Lists
 		<li>First bolte</li>
 		<li>First nahi bolte</li>
 	</ul>
+Images
+   - For Linking Images
+    <img src="aot.jpg" alt="AOT" height="100" width="100"> Just don't forget to put the image in the same folder your file is in.
+Links
+   - For linking webpage and even a particular part of our own webpage
+    <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=5s">Click here</a>
+    Href stands for hyperlink reference.
+Table
+   -  For tables
+   <thead for Table head>
+   <tbody for Table body>
+   <tr for Tbale row>
+   <td for Tbale datacell>
