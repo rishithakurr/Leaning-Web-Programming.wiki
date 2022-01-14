@@ -46,3 +46,10 @@ Table
    <tbody for Table body>
    <tr for Tbale row>
    <td for Tbale datacell>
+Form
+  - Sometime we need entries from even user and that the place where user can entry is callled an Form.
+  <form>
+  	<input type="Text" name="Name" placeholder="Full name daal apna">
+           In here Type is the kind or Type of entries we want from the user.
+           Name is the name we are giving to the form so we can use it later.
+           Placeholder will be the text that is visible to the user before entring the information so user can know what data to enter. Eg - Password
