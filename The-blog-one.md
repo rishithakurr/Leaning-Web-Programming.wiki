@@ -1,1 +1,1 @@
-The extras of learning Web Dev
+[Blog](https://medium.com/@rishithakurr/but-how-does-web-functions-cd43e8e52d0c) on medium, it contains How the web actually function and some small details regarding the same.
